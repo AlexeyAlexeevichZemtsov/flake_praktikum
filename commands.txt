@@ -1,0 +1,17 @@
+# создание виртуального окружения
+python -m venv venv
+
+# активация виртуального окружения
+source venv/Scripts/activate
+
+# обновление pip
+python.exe -m pip install --upgrade pip
+
+# Установка основного Flake8
+pip install flake8
+
+# Установка полезных плагинов для расширенной проверки:
+pip install flake8-docstrings  # Проверяет документацию (docstrings)
+pip install flake8-print       # Предупреждает об оставленных print
+pip install flake8-tidy-imports # Проверяет импорты на соответствие стилю
+pip install flake8-commas      # Следит за правильной расстановкой запятых
